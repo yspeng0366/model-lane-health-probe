@@ -1,0 +1,20 @@
+
+# 全部为示例值，请复制为 config.yaml 后填真实值；不要把真实 key 写进仓库
+lanes:
+  - name: lane-a
+    endpoint: https://api.example.com/v1/chat/completions   # 示例
+    model: example-model-flash                               # 示例
+    timeout_ms: 5000                                         # 示例
+  - name: lane-b
+    endpoint: https://api.example.com/v1/chat/completions   # 示例
+    model: example-model-quick                               # 示例
+    timeout_ms: 4000                                         # 示例
+  - name: lane-c
+    endpoint: https://api.example.com/v1/chat/completions   # 示例
+    model: example-model-pro                                 # 示例
+    timeout_ms: 6000                                         # 示例
+
+probe_timeout_ms: 5000      # 示例
+cooldown_base_seconds: 20   # 示例
+cooldown_max_seconds: 600   # 示例
+balance_unit: tokens        # 示例
